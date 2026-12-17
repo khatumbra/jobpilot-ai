@@ -171,3 +171,6 @@ See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md). API reference: [docs/API_GUIDE.md]
 ## Future improvements
 Alembic migrations, e-mail or desktop notifications, login and multi-user support, OCR,
 a larger skill taxonomy, interview preparation, and tracking replies from e-mail.
+
+## License
+MIT. See [LICENSE](LICENSE).
