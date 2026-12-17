@@ -1,0 +1,12 @@
+SYNTHETIC TEST JOB - NOT A REAL OPENING.
+We are building assistants on top of large language models.
+
+Requirements:
+- Python and LangChain
+- RAG pipelines and FastAPI
+- 0-1 years of experience, freshers welcome
+- Bachelor degree in computer engineering or similar
+
+Nice to have:
+- Kubernetes
+- Production monitoring

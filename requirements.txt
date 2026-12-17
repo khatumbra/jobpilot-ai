@@ -1,0 +1,29 @@
+# Tested together with Python 3.12 on Windows 10.
+# Web
+fastapi==0.167.0
+uvicorn[standard]==0.56.0
+python-multipart==0.0.34
+httpx==0.29.0
+streamlit==1.68.0
+pandas==3.1.2
+# Data
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.4
+SQLAlchemy==2.1.10
+# AI (LangChain model integrations + LangGraph)
+langchain-core==1.9.4
+langchain-google-genai==4.6.0
+langchain-openai==1.8.8
+langgraph==1.3.2
+langgraph-checkpoint-sqlite==3.2.0
+sentence-transformers==6.3.0
+scikit-learn==1.10.0
+# Documents and web pages
+pymupdf==2.2
+python-docx==1.2.0
+beautifulsoup4==4.15.0
+# Browser assistance (then run: python -m playwright install chromium)
+playwright==1.66.0
+# Tests
+pytest==9.2.0

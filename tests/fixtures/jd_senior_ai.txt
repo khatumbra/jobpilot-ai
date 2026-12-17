@@ -1,0 +1,6 @@
+SYNTHETIC TEST JOB - NOT A REAL OPENING.
+
+Requirements:
+- 6+ years of experience in Python and Machine Learning
+- Kubernetes, AWS and MLOps
+- Master's degree required

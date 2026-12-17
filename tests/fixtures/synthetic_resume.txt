@@ -1,0 +1,25 @@
+Asha Testwala
+Ahmedabad, Gujarat | asha.test@example.com | +91 90000 00000 | github.com/asha-testwala
+
+Summary
+Computer engineering graduate interested in building Generative AI applications.
+
+Skills
+Python, LangChain, FastAPI, SQL, Git, Pandas, Scikit-learn
+
+Projects
+Document Q&A Bot | Python, LangChain, ChromaDB
+- Built a RAG pipeline that answers questions over PDF notes.
+- Served the pipeline through a FastAPI endpoint.
+Expense Tracker | Python, SQLite
+- Created a command line tool to record and summarise expenses.
+
+Experience
+Python Intern | Sample Software Pvt Ltd | Jan 2026 - Mar 2026
+- Wrote data cleaning scripts with Pandas.
+
+Education
+B.E. Computer Engineering, Example Institute of Technology, 2022 - 2026
+
+Certifications
+- Machine Learning basics (online course)

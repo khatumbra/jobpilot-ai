@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Personal data: never commit resumes, databases or generated documents
+data/*
+!data/.gitkeep
+generated/*
+!generated/.gitkeep
+*.db
+*.sqlite3
+*.pdf
+*.docx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
